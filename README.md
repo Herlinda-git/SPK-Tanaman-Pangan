@@ -13,9 +13,9 @@ Sistem Pendukung Keputusan Pemilihan Jenis Tanaman Pangan Berdasarkan Kondisi Ta
 - docs/ — Dokumen laporan spesifikasi dan diagram UML (Use Case, Activity, Sequence, Class, Object, State, Deployment).
 - src/ — Kode sumber kelas-kelas aplikasi Java dan Main.java.
 
-  ## Fitur Utama & Parameter Tanah
+ ## Fitur Utama & Parameter Tanah
 - **Aktor Sistem:**  (mengelola data tanaman, data latih, dan melatih model) serta Petani (mengelola lahan, menginput kondisi tanah, melihat hasil rekomendasi dan riwayat).
 - **Parameter Penilaian:** Nitrogen (N), Fosfor (P), Kalium (K), pH Tanah, Kelembapan (%), Suhu (°C), dan Curah Hujan (mm).
 
-  ## Cara Menjalankan Program
-  clone repository projeck: 
+ ## Cara Menjalankan Program
+  clone repository projeck:https://github.com/Herlinda-git/SPK-Tanaman-Pangan.git

@@ -1,5 +1,4 @@
 import java.util.List;
-
 public class Admin extends User {
     public Admin(int id_user, String nama, String email, String password) {
         super(id_user, nama, email, password, "Admin");

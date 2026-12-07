@@ -10,7 +10,6 @@ public class Lahan {
         this.nama = nama;
         this.deskripsi = deskripsi;
     }
-
     public int getIdLahan() { return id_lahan; }
     public String getNama() { return nama; }
 }

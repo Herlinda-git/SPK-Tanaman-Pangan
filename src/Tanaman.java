@@ -8,15 +8,12 @@ public class Tanaman {
         this.nama = nama;
         this.deskripsi = deskripsi;
     }
-
     public int getIdTanaman() {
         return id_tanaman;
     }
-
     public String getNama() {
         return nama;
     }
-
     public String getDeskripsi() {
         return deskripsi;
     }

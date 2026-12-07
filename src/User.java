@@ -13,17 +13,14 @@ public  class User {
         this.password = password;
         this.peran = peran;
     }
-
     public boolean register() {
         System.out.println("Akun " + nama + " (" + peran + ") berhasil didaftarkan.");
         return true;
     }
-
     public boolean login(String email, String password) {
         return this.email != null && this.email.equals(email) 
             && this.password != null && this.password.equals(password);
     }
-
     public String getNama() { return nama; }
     public int getIdUser() { return id_user; }
 }

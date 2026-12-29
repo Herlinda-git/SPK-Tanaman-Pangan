@@ -4,7 +4,6 @@ public class DataLatih {
     private int id_datalatihan;
     private int id_lahan;
     private int id_tanaman;
-
     private double fitur_N;
     private double fitur_P;
     private double fitur_K;
@@ -12,7 +11,6 @@ public class DataLatih {
     private double fitur_kelembapan;
     private double fitur_suhu;
     private double fitur_curah_hujan;
-
     private String label_kelas;
 
     public DataLatih(int id_datalatihan, int id_lahan, int id_tanaman,
@@ -33,20 +31,9 @@ public class DataLatih {
         this.label_kelas = label_kelas;
     }
 
-    public int getIdDatalatihan() { return id_datalatihan; }
-    public int getIdLahan() { return id_lahan; }
     public int getIdTanaman() { return id_tanaman; }
     public String getLabelKelas() { return label_kelas; }
 
-    public double getFiturN() { return fitur_N; }
-    public double getFiturP() { return fitur_P; }
-    public double getFiturK() { return fitur_K; }
-    public double getFiturPH() { return fitur_pH; }
-    public double getFiturKelembapan() { return fitur_kelembapan; }
-    public double getFiturSuhu() { return fitur_suhu; }
-    public double getFiturCurahHujan() { return fitur_curah_hujan; }
-
-    // Mengembalikan ke-7 fitur dalam array untuk perhitungan Naive Bayes
     public double[] getFiturArray() {
         return new double[]{
             fitur_N, fitur_P, fitur_K, fitur_pH,

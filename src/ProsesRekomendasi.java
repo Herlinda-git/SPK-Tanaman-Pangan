@@ -14,17 +14,14 @@ public class ProsesRekomendasi {
             double pH, double kelembapan,
             double suhu, double curahHujan) {
 
-        // Cabang A: Validasi rentang pH tanah (skala wajar 0 - 14)
         if (pH < 0 || pH > 14) {
             return "Gagal: Nilai pH harus berada di antara 0 sampai 14";
         }
 
-        // Cabang B: Validasi unsur hara & parameter lahan tidak boleh negatif
         if (N < 0 || P < 0 || K < 0 || kelembapan < 0 || kelembapan > 100 || curahHujan < 0) {
             return "Gagal: Parameter unsur hara atau kondisi lahan tidak valid";
         }
 
-        // Cabang C: Validasi ketersediaan data latih untuk pelatihan Naive Bayes
         ModelNaiveBayes model = new ModelNaiveBayes(
                 1, 0.0, 0.0, "N, P, K, pH, kelembapan, suhu, curah hujan"
         );
@@ -32,7 +29,6 @@ public class ProsesRekomendasi {
             return "Gagal: Data latih kosong atau tidak memadai";
         }
 
-        // Cabang D (Normal Flow): Jalankan klasifikasi & simpan riwayat
         double[] inputTanah = {N, P, K, pH, kelembapan, suhu, curahHujan};
         RekomendasiResult hasil = model.klasifikasi(inputTanah);
 
@@ -41,7 +37,7 @@ public class ProsesRekomendasi {
         Riwayat riwayat = new Riwayat(
                 1,
                 petani.getIdUser(),
-                "29-12-2026",
+                "30-12-2026",
                 "Lahan=" + lahan.getNamaLahan() + ", N=" + N + ", P=" + P + ", K=" + K + ", pH=" + pH,
                 hasil.getIdTanamanPemenang()
         );

@@ -16,19 +16,8 @@ public class Riwayat {
         this.id_tanaman_rekomendasi = id_tanaman_rekomendasi;
     }
 
-    public int getIdRiwayat() { return id_riwayat; }
-    public int getIdPetani() { return id_petani; }
-    public String getTanggal() { return tanggal; }
-    public String getRingkasanKondisiTanah() { return ringkasan_kondisi_tanah; }
-    public int getIdTanamanRekomendasi() { return id_tanaman_rekomendasi; }
-
     public void simpanRiwayat() {
         System.out.println("[Riwayat] Tersimpan (ID: " + id_riwayat + ", Tanggal: " + tanggal
                 + ", Kondisi: " + ringkasan_kondisi_tanah + ")");
-    }
-
-    public void tampilkanRiwayat() {
-        System.out.println("Riwayat #" + id_riwayat + " | " + tanggal + " | "
-                + ringkasan_kondisi_tanah + " -> ID Tanaman: " + id_tanaman_rekomendasi);
     }
 }

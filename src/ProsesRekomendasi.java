@@ -14,11 +14,19 @@ public class ProsesRekomendasi {
             double pH, double kelembapan,
             double suhu, double curahHujan) {
 
+        double[] parameter = {N, P, K, pH, kelembapan, suhu, curahHujan};
+        for (double nilai : parameter) {
+            if (Double.isNaN(nilai) || Double.isInfinite(nilai)) {
+                return "Gagal: Parameter kondisi tanah harus berupa angka yang valid";
+            }
+        }
+
         if (pH < 0 || pH > 14) {
             return "Gagal: Nilai pH harus berada di antara 0 sampai 14";
         }
 
-        if (N < 0 || P < 0 || K < 0 || kelembapan < 0 || kelembapan > 100 || curahHujan < 0) {
+        if (N < 0 || P < 0 || K < 0 || kelembapan < 0 || kelembapan > 100
+                || suhu < -10 || suhu > 60 || curahHujan < 0) {
             return "Gagal: Parameter unsur hara atau kondisi lahan tidak valid";
         }
 

@@ -18,6 +18,7 @@ public class Riwayat {
 
     public void simpanRiwayat() {
         System.out.println("[Riwayat] Tersimpan (ID: " + id_riwayat + ", Tanggal: " + tanggal
-                + ", Kondisi: " + ringkasan_kondisi_tanah + ")");
+                + ", Kondisi: " + ringkasan_kondisi_tanah
+                + ", ID Tanaman Rekomendasi: " + id_tanaman_rekomendasi + ")");
     }
 }

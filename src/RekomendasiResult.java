@@ -17,8 +17,8 @@ public class RekomendasiResult {
         System.out.println("=== HASIL REKOMENDASI TANAMAN PANGAN ===");
         System.out.println("ID Rekomendasi      : " + id_rekomendasi);
         System.out.println("ID Tanaman Pemenang : " + id_tanaman_pemenang);
-        System.out.println("Probabilitas Utama  : " + (prob_pemenang * 100) + "%");
-        System.out.println("Probabilitas Alt.   : " + (prob_alternatif * 100) + "%");
+        System.out.println("Probabilitas Utama  : " + String.format("%.2f%%", prob_pemenang * 100));
+        System.out.println("Probabilitas Alt.   : " + String.format("%.2f%%", prob_alternatif * 100));
     }
 
     public void setProbAlternatif(double prob_alternatif) { this.prob_alternatif = prob_alternatif; }

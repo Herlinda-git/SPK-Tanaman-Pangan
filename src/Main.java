@@ -1,5 +1,6 @@
 package src;
 
+import java.util.InputMismatchException;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
@@ -53,13 +54,20 @@ public class Main {
 
         while (true) {
             System.out.println("=== [3] INPUT KONDISI TANAH ===");
-            System.out.print("Nitrogen (N)      : "); double n = input.nextDouble();
-            System.out.print("Fosfor (P)        : "); double p = input.nextDouble();
-            System.out.print("Kalium (K)        : "); double k = input.nextDouble();
-            System.out.print("pH Tanah (0-14)   : "); double ph = input.nextDouble();
-            System.out.print("Kelembapan (%)    : "); double lembap = input.nextDouble();
-            System.out.print("Suhu (C)          : "); double suhu = input.nextDouble();
-            System.out.print("Curah Hujan (mm)  : "); double hujan = input.nextDouble();
+            double n, p, k, ph, lembap, suhu, hujan;
+            try {
+                System.out.print("Nitrogen (N)      : "); n = input.nextDouble();
+                System.out.print("Fosfor (P)        : "); p = input.nextDouble();
+                System.out.print("Kalium (K)        : "); k = input.nextDouble();
+                System.out.print("pH Tanah (0-14)   : "); ph = input.nextDouble();
+                System.out.print("Kelembapan (%)    : "); lembap = input.nextDouble();
+                System.out.print("Suhu (C)          : "); suhu = input.nextDouble();
+                System.out.print("Curah Hujan (mm)  : "); hujan = input.nextDouble();
+            } catch (InputMismatchException e) {
+                System.out.println("Input harus berupa angka. Silakan coba lagi.\n");
+                input.next();
+                continue;
+            }
 
             String hasil = spk.prosesRekomendasi(petani, lahan, dataset, n, p, k, ph, lembap, suhu, hujan);
             System.out.println("\nHASIL: " + hasil);
